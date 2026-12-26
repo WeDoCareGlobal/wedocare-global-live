@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0b0c">
+<title>AgentGuard + OmniGuard case study | We Do Care Global</title>
+<meta name="description" content="An evidence-led case study of OmniGuard's documented 50-vector gateway benchmark and the complementary role of AgentGuard in agent tool governance.">
+<link rel="canonical" href="https://wedocare-global.com/case-study-agentguard-omniguard.html">
+<link rel="icon" href="assets/logo-small.webp">
+<link rel="stylesheet" href="style.css">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="We Do Care Global">
+<meta property="og:title" content="Securing autonomous AI workflows | WDCG case study">
+<meta property="og:description" content="A documented OmniGuard gateway benchmark, AgentGuard's complementary control role, and the limits of the current evidence.">
+<meta property="og:url" content="https://wedocare-global.com/case-study-agentguard-omniguard.html">
+<meta property="og:image" content="https://wedocare-global.com/assets/brand-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="shell shell-wide masthead-inner">
+    <a class="brand" href="index.html#main" aria-label="We Do Care Global home">
+      <img src="assets/logo-small.webp" width="76" height="76" alt="We Do Care Global original logo">
+      <span><span class="brand-text">WE DO CARE</span><span class="brand-sub">GLOBAL</span></span>
+    </a>
+    <nav class="mast-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#stack">The stack</a>
+      <a href="index.html#systems">Systems</a>
+      <a href="index.html#approach">Approach</a>
+      <a href="evidence.html">Evidence</a>
+    </nav>
+    <div class="mast-actions">
+      <a class="btn btn-sm btn-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      <button class="menu-btn" hidden aria-controls="main-nav" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="shell">
+  <section class="page-head">
+    <a class="breadcrumb" href="evidence.html">← Evidence index</a>
+    <span class="label">Case study / Security engineering</span>
+    <h1>Securing autonomous AI workflows.</h1>
+    <p class="lede">A documented gateway benchmark for OmniGuard, the complementary agent-tool governance role of AgentGuard, and a clear account of what the available evidence does — and does not — establish.</p>
+    <div class="page-head-meta">
+      <span class="tag tag-warn"><i class="dot"></i>Development evidence</span>
+      <span class="tag">Benchmark dated 11 Oct 2026</span>
+      <span class="tag">50 controlled vectors</span>
+    </div>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">01 / Executive summary</span><h2 class="h2">Security needs<br>more than a prompt.</h2></div>
+      <p>When an AI agent can call tools, retrieve enterprise data or trigger workflows, the request itself becomes part of the authorization boundary. WDCG is developing two complementary control surfaces: gateway-level request inspection with OmniGuard and agent tool-policy governance with AgentGuard.</p>
+    </div>
+    <div class="panels panels-2">
+      <div class="panel">
+        <h3>OmniGuard</h3>
+        <p>A gateway-oriented inspection pipeline. The documented benchmark evaluates 50 controlled request vectors against a reference gateway deployment.</p>
+        <a class="link" href="omniguard.html">Review OmniGuard status ↗</a>
+      </div>
+      <div class="panel">
+        <h3>AgentGuard</h3>
+        <p>An agent-level policy control plane focused on whether tool calls are allowed, limited or recorded. It is intended to complement gateway inspection.</p>
+        <a class="link" href="agentguard.html">Review AgentGuard ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">02 / Documented benchmark</span><h2 class="h2">OmniGuard: 50<br>controlled vectors.</h2></div>
+      <p>The repository README records a benchmark measured on 11 October 2026 against the v2.0 gateway using a dual-stack localhost setup. The raw JSON file is linked below so readers can inspect individual responses and latency observations.</p>
+    </div>
+    <div class="data-table">
+      <table>
+        <caption>Results reported by the OmniGuard repository for the documented reference run</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Reported result</th><th scope="col">Scope</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Test vectors</th><td>50</td><td>25 adversarial + 25 benign</td></tr>
+          <tr><th scope="row">Adversarial requests blocked</th><td>25 / 25 (100%)</td><td>Within this test set</td></tr>
+          <tr><th scope="row">Benign requests accepted</th><td>25 / 25</td><td>0 / 25 false positives in this test set</td></tr>
+          <tr><th scope="row">P50 latency</th><td>3.50 ms</td><td>Reported end-to-end client measurement</td></tr>
+          <tr><th scope="row">P95 latency</th><td>18.18 ms</td><td>Reported end-to-end client measurement</td></tr>
+          <tr><th scope="row">P99 latency</th><td>22.23 ms</td><td>Reported end-to-end client measurement</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">These are repository-documented results from a bounded test set, not a new run performed for this page. They do not establish universal detection, production attack prevention, or a guarantee for other hardware, networks, models or payloads.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://github.com/we-do-care-global/omniguard/blob/main/reports/verified_benchmark_results.json" target="_blank" rel="noopener noreferrer">Inspect raw benchmark JSON ↗</a>
+      <a class="btn" href="https://github.com/we-do-care-global/omniguard/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read benchmark methodology ↗</a>
+      <a class="btn" href="https://github.com/we-do-care-global/omniguard/blob/main/run_live_benchmark.py" target="_blank" rel="noopener noreferrer">Review benchmark runner ↗</a>
+    </div>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">03 / Inspection pipeline</span><h2 class="h2">Five security<br>layers in sequence.</h2></div>
+      <p>The OmniGuard README describes a short-circuiting inspection pipeline. The sequence below summarises the documented architecture; it is not a claim that every layer has been independently certified.</p>
+    </div>
+    <div class="compare">
+      <div><span class="cl">01</span><strong>Trust boundary</strong><p>Classifies input segments by provenance and marks untrusted context.</p></div>
+      <div><span class="cl">02</span><strong>Normalization</strong><p>Canonicalizes text and checks bounded encoded content.</p></div>
+      <div><span class="cl">03</span><strong>Injection detection</strong><p>Applies rule families to identify instruction overrides and related patterns.</p></div>
+      <div><span class="cl">04</span><strong>Tool policy</strong><p>Uses explicit authorization rules; unknown tools are documented as denied by default.</p></div>
+      <div><span class="cl">05</span><strong>Output validation</strong><p>Checks model output for credential and personal-data patterns before return.</p></div>
+      <div><span class="cl">Audit</span><strong>Governance records</strong><p>Documents signed decisions and a bounded audit-emission path for downstream review.</p></div>
+    </div>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">04 / Complementary controls</span><h2 class="h2">Gateway inspection<br>and agent policy.</h2></div>
+      <p>The intended division of responsibility is architectural: inspect requests at the gateway, then enforce explicit permissions at the agent's tool boundary. The current public evidence does not include a combined end-to-end benchmark proving the two systems together.</p>
+    </div>
+    <div class="data-table">
+      <table>
+        <caption>Documented product scope and validation status</caption>
+        <thead><tr><th scope="col">System</th><th scope="col">Control focus</th><th scope="col">Evidence boundary</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">OmniGuard</th><td>Request inspection, injection checks, tool policy, governance headers and output validation.</td><td>50-vector reference benchmark documented in repository.</td></tr>
+          <tr><th scope="row">AgentGuard</th><td>Agent tool-call policy evaluation, rate-limit boundaries and hash-linked audit records.</td><td>Product scope documented; combined benchmark with OmniGuard not established here.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">No combined integration success rate, end-to-end data-leakage rate, unauthorized-tool execution rate or joint latency figure is claimed in this case study.</p>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">05 / Limitations and readiness</span><h2 class="h2">What remains<br>to be proven.</h2></div>
+      <p>Security claims are only as strong as the controls, test scope and operational evidence behind them. The repository itself identifies work that remains before general availability.</p>
+    </div>
+    <div class="panels panels-2">
+      <div class="panel">
+        <h3>Known limitations in the repository</h3>
+        <ul>
+          <li>Bundled API keys are development fixtures and must be replaced before a real deployment.</li>
+          <li>The bounded audit queue drops the oldest events on overflow; this is not a guarantee of lossless audit retention.</li>
+          <li>The README identifies stale gateway test assertions that are not wired into CI.</li>
+          <li>An independent third-party security audit remains on the stated roadmap.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Required next validation</h3>
+        <ul>
+          <li>Run the benchmark from a clean, reproducible environment and publish the exact commit and environment.</li>
+          <li>Exercise AgentGuard and OmniGuard together on allowed and denied tool calls.</li>
+          <li>Test prompt injection, sensitive-data exposure and legitimate workflows.</li>
+          <li>Measure audit completeness, failure behaviour and combined latency.</li>
+          <li>Publish CI links and raw outputs for each integration scenario.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">This is an engineering case study, not a penetration-test report, compliance assessment, SOC 2 report, HIPAA attestation or security certification. The reported benchmark is limited to the stated reference setup and dataset.</p>
+  </section>
+
+  <section class="band band-tight">
+    <div class="band-head">
+      <div><span class="label">06 / Sources</span><h2 class="h2">Inspect the<br>underlying work.</h2></div>
+      <p>Readers can follow the benchmark data and product documentation directly to the source repositories.</p>
+    </div>
+    <div class="panels panels-2">
+      <div class="panel">
+        <h3>OmniGuard evidence</h3>
+        <p><a href="https://github.com/we-do-care-global/omniguard/blob/main/reports/verified_benchmark_results.json" target="_blank" rel="noopener noreferrer">Raw 50-vector benchmark JSON ↗</a></p>
+        <p><a href="https://github.com/we-do-care-global/omniguard/blob/main/README.md" target="_blank" rel="noopener noreferrer">Architecture, methodology and readiness notes ↗</a></p>
+        <p><a href="https://github.com/we-do-care-global/omniguard/blob/main/run_live_benchmark.py" target="_blank" rel="noopener noreferrer">Benchmark runner ↗</a></p>
+      </div>
+      <div class="panel">
+        <h3>AgentGuard and WDCG</h3>
+        <p><a href="agentguard.html">AgentGuard product page</a></p>
+        <p><a href="https://github.com/WeDoCareGlobal/agentguard-next" target="_blank" rel="noopener noreferrer">AgentGuard development repository ↗</a></p>
+        <p><a href="evidence.html">WDCG evidence index</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="foot">
+  <div class="shell">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html#main"><img src="assets/logo-small.webp" width="76" height="76" alt=""><span><span class="brand-text">WE DO CARE</span><span class="brand-sub">GLOBAL</span></span></a>
+        <p>Intelligence without blind spots. Open engineering for governed enterprise AI, with a humanitarian commitment attached.</p>
+      </div>
+      <div><h4>Systems</h4><ul><li><a href="omniguard.html">OmniGuard</a></li><li><a href="agentguard.html">AgentGuard</a></li><li><a href="agentvault.html">AgentVault</a></li><li><a href="enterprise-hybrid-rag.html">Enterprise Hybrid-RAG</a></li><li><a href="agent-eval.html">Agent Eval</a></li><li><a href="foundationcentar.html">FoundationCentar</a></li><li><a href="pharma-intelligence-os.html">Pharma Intelligence OS</a></li></ul></div>
+      <div><h4>Elsewhere</h4><ul><li><a href="https://github.com/WeDoCareGlobal" target="_blank" rel="noopener noreferrer">GitHub organization ↗</a></li><li><a href="evidence.html">Publication index</a></li><li><a href="agentproof.html">AgentProof</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Site terms</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 We Do Care Global · Open engineering</span><span>Public source. Published research. Clear boundaries.</span></div>
+  </div>
+</footer>
+<script src="shared.js" defer></script>
+</body>
+</html>
