@@ -4,8 +4,6 @@
    3D depth, glassmorphism, gradient mesh, tilt cards, premium motion.
    ========================================================================== */
 
-0,700;1,400&family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap');
-
 @font-face {
   font-family: 'Instrument Serif';
   font-style: normal;
@@ -44,9 +42,9 @@
 @font-face {
   font-family: 'Manrope';
   font-style: normal;
-  font-weight: 800;
+  font-weight: 700;
   font-display: swap;
-  src: url(fonts/manrope-800.woff2) format('woff2');
+  src: url(fonts/manrope-700.woff2) format('woff2');
 }
 @font-face {
   font-family: 'JetBrains Mono';
